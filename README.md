@@ -7,7 +7,7 @@ Backend Repository:
 https://github.com/sarveshwar4/toDoBackend
 
 The backend implements user authentication using JWT and provides Todo APIs for create, update, delete, search, pagination, and role-based access control.  
-Note: Role-based access is implemented at the API level in the backend, but it is not yet integrated into the frontend UI.
+darkmode feature admin can access all todos, delete todos
 
 Live Demo:
 Frontend: https://todofrontend-dg3x.onrender.com
